@@ -1,4 +1,4 @@
-name: Cobrinha das contribuições
+name: Contribution snake
 
 on:
   schedule:
@@ -26,6 +26,6 @@ jobs:
         with:
           target_branch: output
           build_dir: dist
-          commit_message: "Atualiza a cobrinha das contribuições"
+          commit_message: "Update contribution snake"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
